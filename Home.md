@@ -12,7 +12,7 @@ Welcome to the SimpleID development site.  Here you will find information about 
  * Bugs, support and enhancements
      * [Troubleshooting guide](http://simpleid.koinic.net/docs/1/troubleshooting)
      * **[[Read this before reporting a bug|Reporting bugs]]**
-     * **[[see here|Reporting security issues]] for details on reporting security issues''')
+     * **[[see here|Reporting security issues]] for details on reporting security issues**
      * [View security advisories](http://simpleid.koinic.net/advisories)
  * [[Developer Documentation]] -- Documentation specific to the developer
 
