@@ -11,14 +11,14 @@ The source code is also compatible with [PHPXref](http://phpxref.sourceforge.net
 
 ## Extending SimpleID
 
- * ["Hooks"] and how to use them
- * Writing ["Custom user store and authentication methods"]
- * Writing ["Extensions"]
+ * [[Hooks]] and how to use them
+ * Writing [[Custom user store and authentication methods]]
+ * Writing [[Extensions]]
 
 ## Assignments
 
- * ["Application settings"] to be used in `store_set`
- * ["Cache types"] to be used in `cache_set`
- * ["OpenID Connect payload fields"] server_payload and token_payload fields assigned to OAuth cache types
- * ["$user additional fields"] additional fields assigned to the `$user` variable
+ * [[Application settings]] to be used in `store_set`
+ * [[Cache types]] to be used in `cache_set`
+ * [[OpenID Connect payload fields]] server_payload and token_payload fields assigned to OAuth cache types
+ * [[$user additional fields]] additional fields assigned to the `$user` variable
 
