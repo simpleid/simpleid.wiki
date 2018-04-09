@@ -1,11 +1,11 @@
 <!-- Name: Hooks -->
 <!-- Version: 5 -->
 <!-- Author: kelvinmo -->
-# Hooks
+# Hooks (SimpleID 1)
 
 ## What are hooks?
 
-SimpleID uses "hooks" to interact with [extensions](/wiki:Extensions/).
+SimpleID uses "hooks" to interact with [[extensions]].
 
 A hook is a PHP function which follows particular conventions.  These are:
 
@@ -18,4 +18,4 @@ Thus to extend SimpleID, an extension has to implement one or more hooks.  When 
 
 ## Where can I get a list of hooks?
 
-A list of hooks available can be found in [source:git/extensions/hooks.php@477dd40 hooks.php].  This page lists all the hooks for a generic extension with the name `hook`.  For example, `hook_checkid` describes the `checkid` hook, which can be implemented by an extension with the name `example` using the `example_checkid` function.
+A list of hooks available can be found in [/extensions/hooks.php](https://github.com/simpleid/simpleid/blob/simpleid1/extensions/hooks.php).  This page lists all the hooks for a generic extension with the name `hook`.  For example, `hook_checkid` describes the `checkid` hook, which can be implemented by an extension with the name `example` using the `example_checkid` function.
