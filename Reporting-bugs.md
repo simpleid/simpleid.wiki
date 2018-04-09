@@ -3,7 +3,7 @@
 <!-- Author: kelvin mo -->
 # Things to consider when reporting bugs
 
-*Please [ReportingSecurityIssues see here] for additional instructions for reporting security issues.*
+*Please [[see here|Reporting security issues]] for additional instructions for reporting security issues.*
 
 When reporting bugs, it would be useful if you could provide:
 
@@ -15,5 +15,3 @@ When reporting bugs, it would be useful if you could provide:
    6. any other information which you think would be useful in diagnosing the problem
 
 Thank you.
-
-[/newticket Create a new ticket]
