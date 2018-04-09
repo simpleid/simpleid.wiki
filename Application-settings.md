@@ -3,7 +3,6 @@
 <!-- Author: kmo -->
 # Assignments: Application Settings
 
-[[PageOutline]]
 
 From version 0.7, SimpleID introduced the concept of *_application settings*_.  Application settings are single pieces of data stored in the persistent data store.
 
@@ -13,7 +12,9 @@ This page sets out the application settings that are available, and application 
 
 ## `site-pairwise-token`
 
-||Since||2.0||
+|Property|Value|
+|-----|---|
+|Since|2.0|
 
 `site-pairwise-token` stores a seed value used to create pairwise pseudonomyous identifiers (PPIDs) under OpenID connect.
 
@@ -22,8 +23,10 @@ This application setting is calculated once.
 
 ## `site-token`
 
-||Previously||["Cache types#token"]||
-||Since||0.7||
+|Property|Value|
+|-----|---|
+|Previously|[Cache type: token](https://github.com/simpleid/simpleid/wiki/Cache-types#token)|
+|Since|0.7|
 
 `site-token` stores a seed value used to create form tokens.  Form tokens are inserted into forms in order to prevent [cross site request forgery](http://en.wikipedia.org/wiki/Cross_site_request_forgery) attacks.
 
@@ -31,8 +34,10 @@ This application setting is calculated once.
 
 ## `version`
 
-||Previously||none||
-||Since||0.7||
+|Property|Value|
+|-----|---|
+|Previously|none|
+|Since|0.7|
 
 `version` stores the version of SimpleID present in the most recent run of `upgrade.php`.  This is not necessarily the version of SimpleID that is currently installed.
 
