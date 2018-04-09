@@ -5,9 +5,9 @@
 
 ## Version-specific Developer Documentation
 
-* ["SimpleID 1 Developer Documentation"]
-* ["SimpleID 2 Developer Documentation"]
+* [[SimpleID 1 Developer Documentation]]
+* [[SimpleID 2 Developer Documentation]]
 
 ## Architecture
 
- * ["Keeping SimpleID Simple"]
+ * [[Keeping SimpleID Simple]]
