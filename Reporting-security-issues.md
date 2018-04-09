@@ -5,7 +5,7 @@
 
 If you discover a vulnerability in SimpleID, keep it confidential.  *Do not disclose the vulnerability to anyone before the advisory is issued.*
 
-You can now use the [/newticket ticket system] to disclose security issues.  However, *please tick the Sensitive box when creating the ticket to ensure the issue remains confidential.*
+Provide details of the vulnerability direct to kmo-at-users.sourceforge.net.  **Do not use the GitHub issue system.**
 
 At a minimum, your report should include:
 
