@@ -15,7 +15,20 @@ At a minimum, your report should include:
 
 If you know how to fix the problem or a temporary workaround, include in the report.
 
-Your report will then be investigated and a fix created.  When a fix is ready, an [advisory](http://simpleid.koinic.net/advisories/) urging users to upgrade is published.  If the vulnerability is discovered for the first time, you will be credited in the advisory.
+We will acknowledge your report as soon as we can.  We will use reasonable
+endeavours to keep you informed while we investigate and create a fix.
+We may ask you for additional information or guidance as part of our
+investigation.
 
 Some bugs take time to correct and the process may involve a review of the code for similar problems.
+
+Your report will then be investigated and a fix created.  When a fix is ready, an [advisory](http://simpleid.koinic.net/advisories/) urging users to upgrade is published.  If the vulnerability is discovered for the first time, you will be credited in the advisory.
+
+Report security bugs in third-party modules to the person or team maintaining
+the module.
+
+## Comments on this Policy
+
+If you have suggestions on how this process could be improved please [create an issue](https://github.com/simpleid/simpleid/issues/new).
+
 
