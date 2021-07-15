@@ -14,5 +14,7 @@ Welcome to the SimpleID development site.  Here you will find information about 
      * **[[Read this before reporting a bug|Reporting bugs]]**
      * **[[see here|Reporting security issues]] for details on reporting security issues**
      * [View security advisories](http://simpleid.koinic.net/advisories)
- * [[Developer Documentation]] -- Documentation specific to the developer
+ * Developer documentation
+     * [[SimpleID 1 Developer Documentation]]
+     * [[SimpleID 2 Developer Documentation|Developer Documentation]]
 
