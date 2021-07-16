@@ -10,10 +10,10 @@ Welcome to the SimpleID development site.  Here you will find information about 
 ## Starting Points
 
  * Bugs, support and enhancements
-     * [Troubleshooting guide](http://simpleid.koinic.net/docs/1/troubleshooting)
+     * [Troubleshooting guide](http://simpleid.org/docs/1/troubleshooting)
      * **[[Read this before reporting a bug|Reporting bugs]]**
-     * **[[see here|Reporting security issues]] for details on reporting security issues**
-     * View security advisories on the [SimpleID website](http://simpleid.koinic.net/advisories) and [Github](https://github.com/simpleid/simpleid/security/advisories)
+     * **[see here](https://github.com/simpleid/simpleid/security/policy) for details on reporting security issues**
+     * View security advisories on the [SimpleID website](http://simpleid.org/advisories) and [Github](https://github.com/simpleid/simpleid/security/advisories)
  * Developer documentation
      * [[SimpleID 1 Developer Documentation]]
      * [[SimpleID 2 Developer Documentation|Developer Documentation]]
