@@ -14,7 +14,5 @@ Welcome to the SimpleID development site.  Here you will find information about 
      * **[[Read this before reporting a bug|Reporting bugs]]**
      * **[see here](https://github.com/simpleid/simpleid/security/policy) for details on reporting security issues**
      * View security advisories on the [SimpleID website](http://simpleid.org/advisories) and [Github](https://github.com/simpleid/simpleid/security/advisories)
- * Developer documentation
-     * [[SimpleID 1 Developer Documentation]]
-     * [[SimpleID 2 Developer Documentation|Developer Documentation]]
+ * [[Developer documentation]]
 
