@@ -1,6 +1,6 @@
 # Events (SimpleID 2)
 
-Hooks are migrated to PSR-14 events.  The following table sets out the old hooks documented in the `api` directory, and their replacement events
+In SimpleID 2, hooks are migrated to PSR-14 events.
 
 ## Description of events
 
@@ -22,6 +22,25 @@ by the user agent.
 
 See the source code documentation of this class for further information on this
 event.
+
+
+### `SimpleID\Protocols\Connect\ConnectClaimsBuildEvent`
+
+Event class: `SimpleID\Protocols\Connect\ConnectClaimsBuildEvent`
+
+Event to collect a set of claims to be included in an ID token or
+UserInfo response.
+
+See the source code documentation of this class for further information on this
+event.
+
+
+### `connect_configuration`
+
+Event class: `SimpleID\Util\Events\BaseDataCollectionEvent` 
+
+Event to collect additional OpenID Connect configuration parameters.  These
+are used in the OpenID Provider Configuration endpoint.
 
 
 ### `consent_revoke`
@@ -157,6 +176,162 @@ Event class: `SimpleID\Util\Events\BaseDataCollectionEvent`
 Event to collect navigation menu items.
 
 
+### `SimpleID\Protocols\OAuth\OAuthAuthGrantEvent`
+
+Event class: `SimpleID\Protocols\OAuth\OAuthAuthGrantEvent`
+
+An event triggered when an authorisation request has been granted.
+
+See the source code documentation of this class for further information on this
+event.
+
+
+### `oauth_auth_check`
+
+Event class: `SimpleID\Protocols\OAuth\OAuthEvent`
+
+Checks an OAuth authorisation request for protocol compliance.
+
+Listeners can use `getRequest()` and `getResponse()` to obtain the
+request and response respectively and modify them, generate errors, etc.
+
+
+### `oauth_auth_resolve`
+
+Event class: `SimpleID\Protocols\OAuth\OAuthEvent`
+
+Resolves an OAuth authorisation request.
+
+Under certain OAuth-based protocols, the authorisation request
+may contain parameters which require resolution before the request
+can be processed further.  For example, under OpenID Connect,
+the `request_uri` parameter will require a query to obtain the
+request object
+
+Listeners can use `getRequest()` and `getResponse()` to obtain the
+request and response respectively and modify them, generate errors, etc.
+
+
+### `oauth_consent_form_build`
+
+Event class: `SimpleID\Forms\FormBuildEvent`
+
+Provides additional form items when displaying the OAuth authorisation
+request form
+
+The state of the form (which can be obtained by calling
+`getFormState()` in the event object) is an array which, at a minimum,
+contains the request and response (which can be obtained from the
+`getRequest()` and `getResponse()` methods).
+
+
+### `oauth_consent_form_submit`
+
+Event class: `SimpleID\Forms\FormSubmitEvent`
+
+Processes the OAuth authorisation request consent form.
+
+The form state contains the same elements as per the
+[`oauth_consent_form_build`](#oauth_consent_form_build) event.
+
+
+### `SimpleID\Protocols\OAuth\OAuthInitClientEvent`
+
+Event class: `SimpleID\Protocols\OAuth\OAuthInitClientEvent`
+
+An event to authenticate an OAuth client.
+
+See the source code documentation of this class for further information on this
+event.
+
+
+### `SimpleID\Protocols\OAuth\OAuthInitTokenEvent`
+
+Event class: `SimpleID\Protocols\OAuth\OAuthInitTokenEvent`
+
+An event to authenticate an access token.
+
+See the source code documentation of this class for further information on this
+event.
+
+
+### `SimpleID\Protocols\OAuth\OAuthProcessAuthRequestEvent`
+
+Event class: `SimpleID\Protocols\OAuth\OAuthProcessAuthRequestEvent`
+
+An event to process an OAuth authorisation request to determine whether the
+user has granted access.
+
+See the source code documentation of this class for further information on this
+event.
+
+
+### `oauth_response_types`
+
+Event class: `SimpleID\Util\Events\BaseDataCollectionEvent`
+
+Event to collect the OAuth response types available.
+
+
+### `SimpleID\Protocols\OAuth\OAuthTokenGrantEvent`
+
+Event class: `SimpleID\Protocols\OAuth\OAuthTokenGrantEvent`
+
+An event triggered when an access token is being issued.
+
+See the source code documentation of this class for further information on this
+event.
+
+
+### `SimpleID\Protocols\OpenID\OpenIDCheckEvent`
+
+Event class: `SimpleID\Protocols\OpenID\OpenIDCheckEvent`
+
+An event to process an OpenID authentication request.
+
+See the source code documentation of this class for further information on this
+event.
+
+
+### `openid_consent_form_build`
+
+Event class: `SimpleID\Forms\FormBuildEvent`
+
+Provides additional form items when displaying the relying party consent
+form.
+
+The state of the form (which can be obtained by calling
+`getFormState()` in the event object) is an array which, at a minimum,
+contains the following elements:
+
+- the request and response (which can be obtained from the
+  `getRequest()` and `getResponse()` methods on the form state object)
+- `prefs` the user preferences for this relying party
+
+
+### `openid_consent_form_submit`
+
+Event class: `SimpleID\Forms\FormSubmitEvent`
+
+Processes the relying party consent form.
+
+This provides listeners with the opportunity to modify the OpenID response
+or the change the user's preferences by editing the form state.
+
+The form state contains the same elements as per the
+[`openid_consent_form_build`](#openid_consent_form_build) event.
+
+
+### `SimpleID\Protocols\OpenID\OpenIDResponseBuildEvent`
+
+Event class: `SimpleID\Protocols\OpenID\OpenIDResponseBuildEvent`
+
+An event to allow modification of an OpenID response.
+
+See the source code documentation of this class for further information on this
+event.
+
+
 ### `post_init`
 
 Event class: `SimpleID\Util\Events\BaseStoppableEvent`
@@ -190,6 +365,16 @@ Event to collect additional blocks to be displayed in the user's profile page
 
 A block is coded as an array in accordance with the specifications set
 out in `MyModule`.
+
+
+### `SimpleID\Protocols\ScopeInfoCollectionEvent`
+
+Event class: `SimpleID\Protocols\ScopeInfoCollectionEvent`
+
+An event to collect scope information.
+
+See the source code documentation of this class for further information on this
+event.
 
 
 ### `upgrade_list`
@@ -244,6 +429,14 @@ old hook system and their replacement events.
 |`secretUserDataPaths`|`user_secret_data_paths`     |
 
 
+### ConnectHooks
+
+|Hook Name             |Event name                                          |
+|----------------------|----------------------------------------------------|
+|`connectBuildClaims`  |`SimpleID\Protocols\Connect\ConnectClaimsBuildEvent`|
+|`connectConfiguration`|`connect_configuration`                             |
+
+
 ### IndexHooks
 
 |Hook Name|Event name                |
@@ -267,3 +460,32 @@ old hook system and their replacement events.
 |`nav`            |`nav`             |
 |`profileBlocks`  |`profile_blocks`  |
 |`revokeApp`      |`consent_revoke`  |
+
+
+### OAuthHooks
+
+|Hook Name                |Event name                                             |
+|-------------------------|-------------------------------------------------------|
+|`oAuthConsentForm`       |`oauth_consent_form_build`                             |
+|`oAuthConsentFormSubmit` |`oauth_consent_form_submit`                            |
+|`oAuthGrantAuth`         |`SimpleID\Protocols\OAuth\OAuthAuthGrantEvent`         |
+|`oAuthInitAccessToken`   |`SimpleID\Protocols\OAuth\OAuthInitTokenEvent`         |
+|`oAuthInitClient`        |`SimpleID\Protocols\OAuth\OAuthInitClientEvent`        |
+|`oAuthResolveAuthRequest`|`oauth_auth_resolve`                                   |
+|`oAuthCheckAuthRequest`  |`oauth_auth_check`                                     |
+|`oAuthProcessAuthRequest`|`SimpleID\Protocols\OAuth\OAuthProcessAuthRequestEvent`|
+|`oAuthResponseTypes`     |`oauth_response_types`                                 |
+|`oAuthToken`             |`SimpleID\Protocols\OAuth\OAuthTokenGrantEvent`        |
+|`scopes`                 |`SimpleID\Protocols\ScopeInfoCollectionEvent`          |
+
+
+### OpenIDHooks
+
+|Hook Name                |Event name                                          |
+|-------------------------|----------------------------------------------------|
+|`openIDCheckExtension`   |`SimpleID\Protocols\OpenID\OpenIDCheckEvent`        |
+|`openIDCheckIdentity`    |`SimpleID\Protocols\OpenID\OpenIDCheckEvent`        |
+|`openIDConsentForm`      |`openid_consent_form_build`                         |
+|`openIDConsentFormSubmit`|`openid_consent_form_submit`                        |
+|`openIDResponse`         |`SimpleID\Protocols\OpenID\OpenIDResponseBuildEvent`|
+|`xrdsTypes`              |`xrds_types`                                        |
