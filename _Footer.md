@@ -1,0 +1,1 @@
+The documentation in this wiki is targeted for developers. For information on how to use SimpleID, please see the [SimpleID user documentation](https://simpleid.org/docs/).
