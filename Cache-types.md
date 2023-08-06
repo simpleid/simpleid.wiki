@@ -4,7 +4,7 @@
 # Assignments: Cache Types
 
 
-SimpleID stores various transient data in a cache.  Each item in the cache is assigned a *_type*_ as well as a *_key*_ unique to that type.
+SimpleID stores various transient data in a cache.  Each item in the cache is assigned a *type* as well as a *key* unique to that type.
 
 This page sets out the cache types that are available, and cache types which are reserved.
 
@@ -62,6 +62,10 @@ Stores data in relation to the dynamically registered clients under the OpenID C
 |Key|User name|
 
 Stores the identity URL of the user with the specified user name.
+
+## `login`
+
+See [`user`](#user).
 
 ## `op`
 
